@@ -1,0 +1,81 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#222222">
+
+    <RelativeLayout
+        android:id="@+id/pannelloControlli"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#DDDDDD"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnUp"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:backgroundTint="#3F51B5"
+            android:text="Up"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnSx"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnUp"
+            android:layout_toStartOf="@id/btnUp"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#3F51B5"
+            android:text="Left"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnDown"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnUp"
+            android:layout_centerHorizontal="true"
+            android:backgroundTint="#3F51B5"
+            android:text="Down"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnDx"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnUp"
+            android:layout_toEndOf="@id/btnUp"
+            android:layout_marginStart="10dp"
+            android:backgroundTint="#3F51B5"
+            android:text="Right"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnDown"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#9C27B0"
+            android:text="Restart"
+            android:textColor="#FFFFFF" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/pannelloControlli"
+        android:layout_alignParentTop="true">
+
+        <LinearLayout
+            android:id="@+id/campoDinamico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+</RelativeLayout>
